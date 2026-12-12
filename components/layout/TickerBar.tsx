@@ -1,4 +1,4 @@
-const items = ["RERA registered", "East Bengaluru", "Same-day shortlist", "50+ families helped"];
+const items = ["RERA registered", "Same-day shortlist", "50+ families helped"];
 
 export default function TickerBar() {
   // Two identical halves so the CSS animation can loop by translating -50%.
