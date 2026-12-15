@@ -40,7 +40,7 @@ export default function HeroCopy() {
 
       <motion.a
         className="hx-wa"
-        href={waLink("Hi NextDoorStep, I want a property shortlist for East Bengaluru.")}
+        href={waLink("Hi NextDoorStep, I want a property shortlist for Bengaluru.")}
         target="_blank"
         rel="noopener"
         {...fade(0.3)}

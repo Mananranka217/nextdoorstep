@@ -16,7 +16,7 @@ export const site = {
     "https://script.google.com/macros/s/AKfycbzYasX4CxR3pgmixRN7JROfj1OwM15gr8IBRhg4NnAsKtvHOnmybA3Oj17FByQX7cyC/exec",
 };
 
-export const DEFAULT_WA_TEXT = "Hi NextDoorStep, I want help with resale or rental in East Bengaluru.";
+export const DEFAULT_WA_TEXT = "Hi NextDoorStep, I want help with resale or rental in Bengaluru.";
 
 export function waLink(text: string = DEFAULT_WA_TEXT) {
   return `https://wa.me/${site.whatsappNumber}?text=${encodeURIComponent(text)}`;
