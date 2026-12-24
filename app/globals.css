@@ -3538,3 +3538,54 @@ input:focus, select:focus, textarea:focus { border-color: var(--accent); box-sha
   .faq-a, .faq-icon, .faq-q, .fx-chip { transition: none; }
   .faq-group.is-flash .faq-group-icon { animation: none; }
 }
+
+/* ── Home loan EMI calculator ────────────────────────────────── */
+.emi { display: grid; grid-template-columns: 1.2fr 1fr; gap: var(--sp-4); max-width: 1000px; margin: var(--sp-4) auto 0; padding: var(--sp-4); background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-xl); box-shadow: var(--shadow); }
+.emi-inputs { display: grid; gap: var(--sp-4); align-content: center; }
+.emi-field label { display: flex; justify-content: space-between; flex-wrap: wrap; gap: var(--sp-1); margin-bottom: var(--sp-1); font-size: var(--fs-md); color: var(--text-muted); }
+.emi-field output { font-weight: 600; color: var(--navy); }
+.emi-field input { width: 100%; height: 32px; accent-color: var(--green); cursor: pointer; }
+.emi-result { background: var(--green-tint); border-radius: var(--r-lg); padding: var(--sp-4); }
+.emi-label { margin: 0; font-size: var(--fs-sm); color: var(--text-muted); }
+.emi-number { margin: 0 0 var(--sp-2); font-family: var(--ff-display); font-size: clamp(2rem, 4vw, 2.75rem); line-height: 1.15; color: var(--green-dark); }
+.emi-result dl { margin: 0 0 var(--sp-3); }
+.emi-result dl div { display: flex; justify-content: space-between; gap: var(--sp-2); padding: var(--sp-1) 0; border-top: 1px solid var(--border); font-size: var(--fs-md); }
+.emi-result dt { color: var(--text-muted); }
+.emi-result dd { margin: 0; font-weight: 600; }
+.emi-note { margin: var(--sp-2) 0 0; font-size: var(--fs-xs); color: var(--text-muted); }
+@media (max-width: 760px) {
+  .emi { grid-template-columns: 1fr; padding: var(--sp-2); }
+  .emi-result { padding: var(--sp-3); }
+}
+.emi-chart { grid-column: 1 / -1; min-width: 0; border-top: 1px solid var(--border); padding-top: var(--sp-3); }
+.emi-chart-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: var(--sp-2); }
+.emi-legend { display: flex; gap: var(--sp-2); margin: 0; padding: 0; list-style: none; font-size: var(--fs-sm); color: var(--text-muted); }
+.emi-legend li { display: flex; align-items: center; gap: 6px; }
+.emi-swatch { width: 12px; height: 12px; border-radius: 3px; }
+.emi-principal { background: #008060; }
+.emi-interest { background: var(--accent); }
+.emi-readout { min-height: 3.3em; margin: var(--sp-2) 0; font-size: var(--fs-sm); }
+.emi-bars { display: flex; gap: 2px; height: 200px; border-bottom: 1px solid var(--gray-300); }
+.emi-bar { flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: flex-end; align-items: stretch; gap: 2px; padding: 0; border: 0; background: none; cursor: pointer; opacity: 0.6; }
+.emi-bar.is-active { opacity: 1; }
+.emi-bar span { display: block; width: 100%; max-width: 24px; margin: 0 auto; flex-shrink: 1; }
+.emi-bar span:first-child { border-radius: 4px 4px 0 0; }
+.emi-axis { display: flex; justify-content: space-between; margin-top: 4px; font-size: var(--fs-xs); color: var(--text-muted); }
+.emi-table { margin-top: var(--sp-2); font-size: var(--fs-sm); }
+.emi-table summary { cursor: pointer; font-weight: 600; color: var(--green); }
+.emi-table table { width: 100%; margin-top: var(--sp-1); border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.emi-table th, .emi-table td { padding: 6px 4px; text-align: right; border-bottom: 1px solid var(--border); }
+.emi-table th:first-child, .emi-table td:first-child { text-align: left; }
+@media (max-width: 480px) { .emi-table { font-size: var(--fs-2xs); } }
+.emi-tool { min-width: 0; border-top: 1px solid var(--border); padding-top: var(--sp-3); }
+.emi-tool-sub { margin: var(--sp-1) 0 var(--sp-2); font-size: var(--fs-sm); color: var(--text-muted); }
+.emi-tool-inputs { display: grid; gap: var(--sp-2); margin-bottom: var(--sp-2); }
+.emi-input { display: grid; gap: 4px; font-size: var(--fs-sm); color: var(--text-muted); }
+.emi-input input { width: 100%; padding: 10px 12px; font: inherit; font-size: var(--fs-base); color: var(--text); border: 1px solid var(--border); border-radius: var(--r-sm); }
+.emi-stats { display: grid; gap: var(--sp-1); padding: var(--sp-2); background: var(--green-tint); border-radius: var(--r); }
+.emi-stats div { display: flex; justify-content: space-between; gap: var(--sp-2); font-size: var(--fs-md); }
+.emi-compare { width: 100%; border-collapse: collapse; font-size: var(--fs-sm); font-variant-numeric: tabular-nums; }
+.emi-compare th, .emi-compare td { padding: 8px 4px; text-align: right; border-bottom: 1px solid var(--border); }
+.emi-compare tbody th { text-align: left; font-weight: 400; color: var(--text-muted); }
+.emi-verdict { margin: var(--sp-2) 0 0; font-weight: 600; }
+@media (max-width: 760px) { .emi-tool { grid-column: 1 / -1; } }

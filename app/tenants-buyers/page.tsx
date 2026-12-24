@@ -5,6 +5,7 @@ import HeroImage from "@/components/ui/HeroImage";
 import JourneyPanels from "@/components/tenants/JourneyPanels";
 import PricingTabs from "@/components/tenants/PricingTabs";
 import BuyerPricing from "@/components/tenants/BuyerPricing";
+import EmiCalculator from "@/components/tenants/EmiCalculator";
 import SampleCard from "@/components/sections/SampleCard";
 import PricingTable from "@/components/sections/PricingTable";
 import NexusPackageGrid from "@/components/sections/NexusPackageCard";
@@ -43,6 +44,19 @@ export default function TenantsBuyersPage() {
           <div id="buyer-pricing" className="ptabs-target">
             <BuyerPricing />
           </div>
+        </div>
+      </section>
+
+      <section className="plans-section" id="emi-calculator" aria-labelledby="tb-emi-title">
+        <div className="plans-inner">
+          <SectionHeader
+            id="tb-emi-title"
+            eyebrow="Home loan calculator"
+            title="Know your"
+            accent="monthly EMI."
+            sub="Move the sliders to see what a home could cost you each month."
+          />
+          <EmiCalculator />
         </div>
       </section>
 
