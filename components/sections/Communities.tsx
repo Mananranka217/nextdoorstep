@@ -64,7 +64,7 @@ export default function Communities() {
           </div>
           <div>
             <span className="stat-icon" aria-hidden="true">✓</span>
-            <strong>50+</strong>
+            <strong>60+</strong>
             <span>Deals closed</span>
           </div>
         </div>

@@ -47,8 +47,8 @@ The builder strip is **hidden** until at least one real name is added.
 
 ## Trust strip / stats
 
-- [ ] Confirm "50+ Families assisted" is accurate and current
-- [ ] Confirm "50+ Deals closed" stat in Communities section
+- [ ] Confirm "60+ Families assisted" is accurate and current
+- [ ] Confirm "60+ Deals closed" stat in Communities section
 - [ ] **Needs verification:** "70+ bank partners" stat on /nexus — confirm this number is accurate before launch
 - [ ] **Needs verification:** "30+ Nexus services" stat on /nexus — confirm this number is accurate before launch
 

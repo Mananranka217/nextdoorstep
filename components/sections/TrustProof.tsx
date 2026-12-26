@@ -25,7 +25,7 @@ export default function TrustProof() {
         <StaggerItem>
           <article className="trust-card trust-card--families" style={{ height: "100%" }}>
             <div className="trust-card-top">
-              <span className="trust-icon" aria-hidden="true">50+</span>
+              <span className="trust-icon" aria-hidden="true">60+</span>
               <span className="trust-badge">Verified</span>
             </div>
             <strong>Families assisted</strong>
