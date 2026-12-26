@@ -38,7 +38,7 @@ The AI agents ran alongside this site. Their code is not in this repo.
 
 ![Proptech thesis](docs/thesis.jpg)
 
-There are also pages for [owners](https://nextdoorstep.in/owners/), [tenants and buyers](https://nextdoorstep.in/tenants-buyers/), [pricing](https://nextdoorstep.in/pricing/) and [questions](https://nextdoorstep.in/faq/).
+There are also pages for [owners](https://nextdoorstep.in/owners), [tenants and buyers](https://nextdoorstep.in/tenants-buyers), [pricing](https://nextdoorstep.in/pricing) and [questions](https://nextdoorstep.in/faq).
 
 ## Run it yourself
 
