@@ -25,10 +25,10 @@ const rows: Row[] = [
     text: "Buyer, seller, bank, legal team, document runner, and registration office — we coordinate everyone so you don't have to make ten calls to find out where things stand.",
   },
   {
-    icon: "70+",
+    icon: "30+",
     group: "Finance",
     title: "Best rate, without the bank runaround",
-    text: "Loan comparison across 70+ bank partners, approval follow-up, and bank-side document coordination — so you get a competitive rate and the sanction letter on time.",
+    text: "Loan comparison across 30+ bank partners, approval follow-up, and bank-side document coordination — so you get a competitive rate and the sanction letter on time.",
     bank: true,
   },
   {

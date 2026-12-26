@@ -67,7 +67,7 @@ export default function NexusHero({ image }: { image: ReactNode }) {
 
       <dl className="nx-stats" aria-label="Nexus highlights">
         <div>
-          <dt><strong><CountUp to={70} suffix="+" /></strong></dt>
+          <dt><strong><CountUp to={30} suffix="+" /></strong></dt>
           <dd>Bank partners</dd>
         </div>
         <div>

@@ -3,7 +3,7 @@ import { Bank, Certificate, Desk, ShieldCheck } from "@/components/owners/icons"
 
 const items = [
   { icon: <ShieldCheck size={26} />, value: "RERA", title: "Registered support", text: "PRM/KA/RERA/1251/310/AG/260423/007159 for added confidence." },
-  { icon: <Bank size={26} />, value: "70+", title: "Bank partners", text: "Loan comparison and bank-side document coordination when needed." },
+  { icon: <Bank size={26} />, value: "30+", title: "Bank partners", text: "Loan comparison and bank-side document coordination when needed." },
   { icon: <Certificate size={26} />, value: "30+", title: "Nexus services", text: "Verification, deed preparation, registration, khata, BESCOM, and tax transfers." },
   { icon: <Desk size={26} />, value: "Same day", title: "Clear next step", text: "Share the property stage and we map the right package within a few hours." },
 ];
